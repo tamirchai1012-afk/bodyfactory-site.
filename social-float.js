@@ -9,7 +9,7 @@
     ig: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1.2" fill="currentColor" stroke="none"/></svg>'
   };
   const links = [
-    ['אינסטגרם', 'https://www.instagram.com/tamirchai1/', 'ig'],
+    ['אינסטגרם', 'https://www.instagram.com/tamirchai/', 'ig'],
     ['וואטסאפ', 'https://wa.me/972537255526?text=' + encodeURIComponent('היי תמיר, הגעתי דרך האתר של Body Factory ורציתי לשמוע על אימון ניסיון.'), 'wa']
   ];
   for (const [label, url, type] of links) {
